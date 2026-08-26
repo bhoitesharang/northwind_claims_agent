@@ -1,0 +1,6 @@
+
+    COUNTERPARTY RISK ALERT
+
+    Counterparty: ABC Hedge Fund
+    Reason: Calculated risk level is HIGH; exposure of INR 120 million breaches the INR 100 million approved limit.
+    

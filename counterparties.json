@@ -1,0 +1,17 @@
+{
+    "ABC Hedge Fund":{
+        "exposure":120,
+        "limit":100,
+        "pd":0.04
+    },
+    "XYZ Bank":{
+        "exposure":200,
+        "limit":150,
+        "pd":0.01
+    },
+    "Global Trading Ltd":{
+        "exposure":90,
+        "limit":100,
+        "pd":0.08
+    }
+}
